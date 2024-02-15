@@ -2,18 +2,8 @@
 This document outlines the Scrum methodology implemented by the Zoonotify project team. For a foundational understanding of Scrum, please visit: Scrum Guide.
 Our Scrum cycle, known as a Sprint, lasts for 2 weeks. It starts on a Tuesday with Sprint Planning and concludes on a Monday two aweeks later with Sprint Review and Retrospective. A full-time developer is expected to commit to approximately 72 man-hours per sprint, based on a 6-hour focused workday.
 # Roles
-<html>
-<body>
-<!--StartFragment-->
-Role | Responsibilities
--- | --
-Product Owner | Defines the product vision, manages the Product Backlog, and ensures the team aligns with the product goals.
-Scrum Master | Facilitates Scrum events, ensures Scrum practices are followed, and works to remove impediments for the team.
-Developers | Deliver increments of the product, collaborate on the Sprint Backlog, and continuously improve their work process.
+<img width="476" alt="image" src="https://github.com/SiLeBAT/zoonotify-resources/assets/77792173/5e9207d1-72f5-45f3-b76d-a173b28b09f4">
 
-<!--EndFragment-->
-</body>
-</html>
 
 # Events
 
